@@ -30,3 +30,9 @@ $ docker-compose up -d nginx mysql phpmyadmin
 $ docker-compose stop
 ```
 
+# 使いそうなやつ
+
+## Auth
+
+[Laravelの標準Authentication(Auth)の動きを調べてみる - Qiita](http://qiita.com/zaburo/items/9fcf0f4c771e011a4d35)
+
