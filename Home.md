@@ -9,6 +9,10 @@
 - [Laravel開発環境をLaradockで構築する ｜ Tips Note by TAM](https://www.tam-tam.co.jp/tipsnote/program/post11885.html)
 - [Laravel : laradockでlaravelの開発環境構築 | DN-Web64](http://www.dn-web64.com/archives/web/laradock_laravel/)
 
+## 通話系
+
+- https://www.slideshare.net/TakumaKatagiri/skyway-57990975
+
 # windows
 
 - [インストール](http://qiita.com/ProjectEuropa/items/29ced68928374e52544d)
