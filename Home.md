@@ -11,7 +11,11 @@
 
 ## 通話系
 
+- [SkyWay ドキュメント](https://nttcom.github.io/skyway/docs/)
 - https://www.slideshare.net/TakumaKatagiri/skyway-57990975
+- [ビデオチャット＆テキストチャット作成チュートリアル！WebRTCを簡単＆柔軟に使える「SkyWay」を使ってみよう | HTML5Experts.jp](https://html5experts.jp/katsura/16331/)
+
+SKWPeerオブジェクトは生成時、ランダムなID（以下、PeerID）が付与されます。
 
 # windows
 
